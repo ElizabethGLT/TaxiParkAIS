@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+**/.vs/
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Файлы пользователя и настройки IDE
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Временные файлы
+*.cache
+*.log
+*.tmp
+*.pdb
+*.mdb
+
+# Локальные файлы баз данных и резервные копии
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.trn
